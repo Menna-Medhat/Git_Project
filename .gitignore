@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Models & large files
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Data folders
+data/
+outputs/
+
+# VS Code
+.vscode/
